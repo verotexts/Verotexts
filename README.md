@@ -1,6 +1,6 @@
 # Hey, I'm Stephane Clerge 👋
 
-**Visual Designer · Presentation Specialist · Product Builder**
+**Full-Stack Developer | Building AI-Driven Systems | React • Supabase • Stripe**
 📍 New York City
 
 ---
